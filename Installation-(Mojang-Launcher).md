@@ -55,11 +55,3 @@ Note: you probably want to keep a fresh copy of the jar, as installing new versi
 - If you have not been running older versions of Minecraft in the past, you may find that you aren't getting any sound due to Mojang recently making the old sound files unavailable for download. Unfortunately, you will need to search online for solutions to this problem (it is common to all old versions of MC, not just Better Than Wolves installs), as it is currently beyond the scope of the mod to resolve it.
 
 - For Mac Users: Note that the default file management utility on Macs tends to overwrite directories during install rather than merge them appropriately. As a result, you will either need to manually copy over the files in each subdirectory, or use a third-party utility to perform the above process. Failing to do so will likely result in the game crashing on startup.
-
-## Server Installation Instructions
-
-1) Make sure Minecraft is not running.
-2) Open your `minecraft_server.jar` with 7zip or other program
-3) Copy all the files and folders in Better Than Wolves' server download into your `minecraft_server.jar` (overwriting any existing files).
-4) Optionally, copy the mod's config file into the same directory that contains `minecraft_server.jar`.
-5) Obviously, clients connecting to your server will need to have BTW installed.
