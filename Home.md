@@ -8,4 +8,4 @@ BTW is a "jar mod", this means it's installed quite differently from most mods. 
 
 ## Source Code
 
-If you are looking for the source code for Better Than Wolves (we even have the source for 4.B0000003), [have a look here](https://github.com/BTW-Community/BTW-Public/wiki/Source-Code)
+Better than wolves is now open source, you can [get the source code](https://github.com/BTW-Community/BTW-Public/wiki/Source-Code) for any version ([including 4.B0000003](https://github.com/BTW-Community/BTW-Public/releases/tag/BTW-4.B0000003)).
