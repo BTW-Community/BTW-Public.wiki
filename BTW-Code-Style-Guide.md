@@ -21,6 +21,8 @@ Brace placement around non-empty blocks should follow the Stroustrup Variation o
 - Line break before the closing brace
 - Line break after the closing brace
 
+Exception: line-wrapped block openings should have a line break before the opening brace.
+
 Example:
 ```
 return () -> {
@@ -47,6 +49,12 @@ return new MyClass() {
         }
     }
 };
+
+if (int foo == 0 &&
+        int bar == 0)
+{
+    doSomething();
+}
 ```
 
 ## Empty Blocks
