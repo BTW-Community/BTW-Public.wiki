@@ -134,7 +134,7 @@ Local variables are declared close to where they are first used (within reason) 
 
 ### Arrays
 #### Block-Like Initializers
-Array initializers can optionally be block-like, with braces and entries on their own lines. When used in this way, the closing brace stays attached to the last entry.
+Array initializers can optionally be block-like, in which case brace convention follows that of non-empty blocks stated above.
 
 The following are all valid:
 ```
@@ -142,14 +142,17 @@ new int[] {
     1,
     2,
     3,
-    4};
+    4
+};
 
 new int[] {
     1, 2
-    3, 4};
+    3, 4
+};
 
 new int[] {
-    1, 2, 3, 4};
+    1, 2, 3, 4
+};
 ```
 
 #### No C-style Array Declarations
