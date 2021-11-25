@@ -15,7 +15,7 @@ Exactly one blank line separates each section that is present.
 Braces are used with `if`, `else`, `for`, `do`, and `while` statements, even when the body is empty or contains only a single statement.
 
 ## Non-empty Blocks
-Brace placement around non-empty blocks should follow the Stroustrup Variation of Kernighan & Richie Style, which can be found [https://en.wikipedia.org/wiki/Indentation_style#Variant:_Stroustrup](here):
+Brace placement around non-empty blocks should follow the Stroustrup Variation of Kernighan & Richie Style, which can be found [here](https://en.wikipedia.org/wiki/Indentation_style#Variant:_Stroustrup):
 - No line break before the opening brace
 - Line break after the opening brace
 - Line break before the closing brace
