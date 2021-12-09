@@ -17,11 +17,11 @@ Braces are used with `if`, `else`, `for`, `do`, and `while` statements, even whe
 ## 2.2 Non-empty Blocks
 Brace placement around non-empty blocks should follow the Stroustrup Variation of Kernighan & Richie Style, which can be found [here](https://en.wikipedia.org/wiki/Indentation_style#Variant:_Stroustrup):
 - No line break before the opening brace
+    - Exception: line-wrapped block openings should have a line break before the opening brace.
 - Line break after the opening brace
 - Line break before the closing brace
 - Line break after the closing brace
-
-Exception: line-wrapped block openings should have a line break before the opening brace.
+- A single blank line after the closing brace, unless the closing brace is the middle of a compound block (e.g. `if/else`)
 
 Example:
 ```
