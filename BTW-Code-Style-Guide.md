@@ -192,50 +192,50 @@ Fields should always be declared at the top of the segment they belong to.
 ## 6.1 Rules Common to All Identifiers
 Identifiers use only ASCII letters and digits, and, in a small number of cases noted below, underscores.
 
-### 6.2 Prefixes
+### 6.1.1 Prefixes
 Use of Hungarian notation or any other prefixes is not allowed. For example, do not prefix variables with their type, and do not use m_ to denote fields.
 
-### 6.3 Camel Case
+### 6.1.2 Camel Case
 When converting a phrase into camel case, acronyms should be treated as a single letter. If a name in lower camel case begins with an acronym, the acronym should be all lowercase. Otherwise the acronym should be all uppercase.
 
-## 7 Rules by Identifier Type
-### 7.1 Package Names
+## 6.2 Rules by Identifier Type
+### 6.2.1 Package Names
 Package names are all lowercase, with no underscores.
 
-### 7.2 Class Names
+### 6.2.2 Class Names
 Class names are written in UpperCamelCase
 
-### 7.3 Method Names
+### 6.2.3 Method Names
 Methods are named using lowerCamelCase. They do not begin with a capital letter, and do not use underscores, with the following expcetion:
 - A private variant of a public method which contains the actual logic (with the public method handling translation to the private method) may use the suffix `_do`
 
-### 7.4 Constant Names
+### 6.2.4 Constant Names
 Constant names use CONSTANT_CASE.
 
 A constant is any static final field which is immutable and whose methods have no side-effects. If any part of the instances observable state can change, then it is not a constant.
 
-### 7.5 Non-Constant Field Names
+### 6.2.5 Non-Constant Field Names
 Non-constant field names use lowerCamelCase.
 
-### 7.6 Parameter Names
+### 6.2.6 Parameter Names
 Parameter names use lowerCamelCase.
 
 Single character parameter names should not be used, except in the case of immediately obvious parameters such as x, y, and z for coordinates.
 
-### 7.7 Local Variable Names
+### 6.2.7 Local Variable Names
 Local variables use lowerCamelCase.
 
 Do not prefix temp variables with "temp" unless omitting the prefix would cause ambiguity. Even in such cases, this practice is discouraged and other naming conventions should be used.
 
 Even when final and immutable, local variables are not considered constants and should not be styled as such.
 
-## 8 Conventions
-### 8.1 Class Names
+## 6.3 Conventions
+### 6.3.1 Class Names
 Class names are to follow the naming conventions used in MCP, with the generic type preceding the specific type (i.e. BlockStone, not StoneBlock).
 
 Interfaces are to be preceded by the "I" prefix, and Enums preceded by the "Enum" prefix. (Note that this is against java code style but maintains consistency with MCP naming conventions).
 
-### 8.2 Boolean Getters and Setters
+### 6.3.2 Boolean Getters and Setters
 Boolean getters and setters should be preceded by `is` and `set`, respectively.
 
 Example:
@@ -251,19 +251,19 @@ public void setFoo(boolean foo) {
 
 Do not use `getIs` or `setIs` for boolean getters or setters.
 
-### 8.3 Coordinates
+### 6.3.3 Coordinates
 x, y, and z should be used for coordinates. i, j, and k should not be used except as local coordinates with respect to x, y, and z.
 
 More specific coordinate names should have the coordinate at the end of the name. e.g. `velocityX` not `xVelocity`
 
-# 9 Programming Practices
-## 9.1 @Override
+# 7 Programming Practices
+## 7.1 @Override
 Always use @Override wherever it is legal.
 
-## 9.2 Static Members
+## 7.2 Static Members
 Static members should always be qualified using the class. Never use an instance to refer to a static member.
 
-## 9.3 Caught Exceptions
+## 7.3 Caught Exceptions
 it is very rarely correct to do nothing in response to a caught exception. (Typical responses are to log it, or if it is considered "impossible", rethrow it as an AssertionError.)
 
 When it truly is appropriate to take no action whatsoever in a catch block, the reason this is justified is explained in a comment.
