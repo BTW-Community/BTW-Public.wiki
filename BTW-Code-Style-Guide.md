@@ -179,7 +179,7 @@ public protected private abstract default static final transient volatile synchr
 ```
 
 ### 4.8 Numeric Literals
-Numeric literals always use capital letters to denote their type e.g. `1.5F or 300000000L`
+Numeric literals, if present, always use capital letters to denote their type e.g. `1.5F or 300000000L`
 
 ## 5 Class Segmentation
 A large class may be segmented into logical blocks for improved readability.
