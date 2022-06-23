@@ -160,9 +160,9 @@ The square brackets form a part of the type, not the variable: `String[] args`, 
 
 ### 4.4 Switch Statements
 #### 4.4.1 Indentation and Whitespace
-As with any other block, the contents of a case statement are indented by 1 tab. However, `case:` and `default` statements may be placed at the same level of indentation as the `switch` statement.
+As with any other block, the contents of a case statement are indented by 1 tab. However, `case` and `default` statements may be placed at the same level of indentation as the `switch` statement.
 
-No additional blank lines are present before or after each case.
+Case and default statements should be placed on their own lines. No additional blank lines are present before or after each case.
 
 ### 4.5 Annotations
 Annotations applying to a class, method, or constructor appear immediately before the declaration, with a line break after each annotation.
