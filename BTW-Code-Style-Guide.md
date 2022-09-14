@@ -181,10 +181,10 @@ public protected private abstract default static final transient volatile synchr
 ### 4.8 Numeric Literals
 Numeric literals, if present, always use capital letters to denote their type e.g. `1.5F or 300000000L`
 
-## 5 Class Segmentation
+# 5 Class Segmentation
 A large class may be segmented into logical blocks for improved readability.
 
-These blocks should be separated by a double slash "//" followed by six dashes "------", a space, the header name, a space, six more dashes, and another double slash.
+These blocks should be separated by a double slash "//" followed by six dashes "------", a space, the header name, a space, six more dashes, and another double slash. Further hierarchical divisions may be created by increasing the number of dashes used (e.g. from six to twelve).
 
 Fields should always be declared at the top of the segment they belong to.
 
@@ -230,13 +230,20 @@ Do not prefix temp variables with "temp" unless omitting the prefix would cause 
 Even when final and immutable, local variables are not considered constants and should not be styled as such.
 
 ## 6.3 Conventions
-### 6.3.1 Class Names
-Class names are to follow the naming conventions used in MCP, with the generic type preceding the specific type (i.e. BlockStone, not StoneBlock).
+### 6.3.1 Package Names
+Packages are to use only lowercase letters in their names, and should generally use singular nouns as names, e.g. `btw.block.tileentity`.
 
-Interfaces are to be preceded by the "I" prefix, and Enums preceded by the "Enum" prefix. (Note that this is against java code style but maintains consistency with MCP naming conventions).
+When creating a package to hold a collection of similar objects, such as Block definitions, the package name may be plural, e.g. `btw.item.items`.
 
-### 6.3.2 Boolean Getters and Setters
-Boolean getters and setters should be preceded by `is` and `set`, respectively.
+Exceptions to the package naming conventions may also be made if it would increase clarity.
+
+### 6.3.2 Class Names
+Class names are to use conversational order as much as possible e.g. `RoughStoneBlock` instead of `BlockStoneRough`. Exception to this may be made when grouping classes together, e.g. `BucketBlockWater` and `BucketBlockLava`, in which case either style is allowed.
+
+Enums and interfaces should not be preceded by any prefixes such as "I" or "Enum".
+
+### 6.3.3 Boolean Getters and Setters
+Boolean getters and setters should be preceded by `is` (or another question such as `has`) and `set`, respectively.
 
 Example:
 ```
@@ -251,7 +258,7 @@ public void setFoo(boolean foo) {
 
 Do not use `getIs` or `setIs` for boolean getters or setters.
 
-### 6.3.3 Coordinates
+### 6.3.4 Coordinates
 x, y, and z should be used for coordinates. i, j, and k should not be used except as local coordinates with respect to x, y, and z.
 
 More specific coordinate names should have the coordinate at the end of the name. e.g. `velocityX` not `xVelocity`
