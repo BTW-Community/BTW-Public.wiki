@@ -212,7 +212,7 @@ Methods are named using lowerCamelCase. They do not begin with a capital letter,
 ### 6.2.4 Constant Names
 Constant names use CONSTANT_CASE.
 
-A constant is any static final field which is immutable and whose methods have no side-effects. If any part of the instances observable state can change, then it is not a constant.
+A constant is any static final field which is immutable and whose methods have no side-effects. If any part of the instance's observable state can change, then it is not a constant.
 
 ### 6.2.5 Non-Constant Field Names
 Non-constant field names use lowerCamelCase.
@@ -220,12 +220,8 @@ Non-constant field names use lowerCamelCase.
 ### 6.2.6 Parameter Names
 Parameter names use lowerCamelCase.
 
-Single character parameter names should not be used, except in the case of immediately obvious parameters such as x, y, and z for coordinates.
-
 ### 6.2.7 Local Variable Names
 Local variables use lowerCamelCase.
-
-Do not prefix temp variables with "temp" unless omitting the prefix would cause ambiguity. Even in such cases, this practice is discouraged and other naming conventions should be used.
 
 Even when final and immutable, local variables are not considered constants and should not be styled as such.
 
@@ -233,7 +229,7 @@ Even when final and immutable, local variables are not considered constants and 
 ### 6.3.1 Package Names
 Packages are to use only lowercase letters in their names, and should generally use singular nouns as names, e.g. `btw.block.tileentity`.
 
-When creating a package to hold a collection of similar objects, such as Block definitions, the package name may be plural, e.g. `btw.item.items`.
+When creating a package to hold a collection of similar objects, such as Block or Item definitions, the package name may be plural, e.g. `btw.item.items`.
 
 Exceptions to the package naming conventions may also be made if it would increase clarity.
 
@@ -258,7 +254,13 @@ public void setFoo(boolean foo) {
 
 Do not use `getIs` or `setIs` for boolean getters or setters.
 
-### 6.3.4 Coordinates
+### 6.3.4 Variable Names
+
+Single character field, parameter, or local variable names should not be used, except in the case of immediately obvious names such as x, y, and z for coordinates.
+
+Do not prefix temp variables with "temp" unless omitting the prefix would cause ambiguity. Even in such cases, this practice is discouraged and other naming conventions should be used.
+
+### 6.3.5 Coordinates
 x, y, and z should be used for coordinates. i, j, and k should not be used except as local coordinates with respect to x, y, and z.
 
 More specific coordinate names should have the coordinate at the end of the name. e.g. `velocityX` not `xVelocity`
