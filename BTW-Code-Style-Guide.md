@@ -118,7 +118,6 @@ A space after the "//" preceding a single line comment is allowed but not requir
 Space between parenthesis or braces and the inner contents is not allowed e.g. `foo( x )`
 
 Trailing whitespace is not allowed.
-- Exception: a single trailing space following a comma or operator (or operator-like symbol) in a line-wrapped statement is allowed, but not encouraged.
 
 ## 4 Specific Constructs
 ### 4.1 Enum classes
