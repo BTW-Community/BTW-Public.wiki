@@ -1,3 +1,5 @@
+# ** WARNING: THESE ARE OLD INSTRUCTIONS FOR PRE-FABRIC COMMUNITY EDITION. ONLY USE THESE FOR CE VERSIONS 1.X. FROM 2.0 ONWARDS, WE ONLY SUPPORT MULTIMC/PRISM LAUNCHERS **
+
 1) Navigate to your Minecraft install directory and open the file named `options.txt` in a text editor. Delete the line that reads `lang:en_us` (or whatever language is referred to after `lang:`). This prevents a crash when loading older version of the game.
 
 2) Start the Minecraft launcher, click on the 3-line menu button to the top right to display additional options, then click "Launch Options", then "Add New". Give your configuration an appropriate name (eg. "Minecraft_1_5_2"). In the "Name" box, select "release 1.5.2" in the "Version" drop down, and click "save" This will create a vanilla configuration of the version of Minecraft BTW is based upon (1.5.2).
