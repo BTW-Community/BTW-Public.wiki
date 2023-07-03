@@ -1,4 +1,4 @@
-# ** WARNING: THESE ARE OLD INSTRUCTIONS FOR PRE-FABRIC COMMUNITY EDITION. ONLY USE THESE FOR CE VERSIONS 1.X. FROM 2.0 ONWARDS, WE ONLY SUPPORT MULTIMC/PRISM LAUNCHERS **
+# WARNING: THESE ARE OLD INSTRUCTIONS FOR PRE-FABRIC COMMUNITY EDITION. ONLY USE THESE FOR CE VERSIONS 1.X. FROM 2.0 ONWARDS, WE ONLY SUPPORT MULTIMC/PRISM LAUNCHERS
 
 1) Navigate to your Minecraft install directory and open the file named `options.txt` in a text editor. Delete the line that reads `lang:en_us` (or whatever language is referred to after `lang:`). This prevents a crash when loading older version of the game.
 
