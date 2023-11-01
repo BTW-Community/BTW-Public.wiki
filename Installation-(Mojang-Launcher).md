@@ -1,4 +1,7 @@
-## WARNING: THESE ARE OLD INSTRUCTIONS FOR PRE-FABRIC COMMUNITY EDITION. ONLY USE THESE FOR CE VERSIONS 1.X. FOR 2.0 ONWARDS, [USE THIS GUIDE](https://www.sargunster.com/btwforum/viewtopic.php?t=10201)
+## WARNING: THESE ARE OLD INSTRUCTIONS FOR PRE-FABRIC COMMUNITY EDITION. ONLY USE THESE FOR CE VERSIONS 1.X. 
+**FOR COMMUNITY EDITION 2.0+, [USE THIS GUIDE](https://www.sargunster.com/btwforum/viewtopic.php?t=10201)**
+
+***
 
 1) Navigate to your Minecraft install directory and open the file named `options.txt` in a text editor. Delete the line that reads `lang:en_us` (or whatever language is referred to after `lang:`). This prevents a crash when loading older version of the game.
 
