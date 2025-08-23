@@ -4,4 +4,4 @@ If you are looking for detailed information on how to play the mod, check out [t
 
 ## Installation
 
-[Follow the forum installation](https://wiki.btwce.com/index.php?title=Installation)
+[Installation page on the Wiki](https://wiki.btwce.com/index.php?title=Installation)
