@@ -121,7 +121,7 @@ Trailing whitespace is not allowed.
 
 ## 4 Specific Constructs
 ### 4.1 Enum classes
-Each entry to an enum is always follwoed by a line break. An additional single blank line is also allowed.
+Each entry to an enum is always followed by a line break. An additional single blank line is also allowed.
 
 ### 4.2 Variable Declarations
 #### 4.2.1 One Variable per declaration
