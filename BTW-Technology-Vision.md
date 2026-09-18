@@ -5,6 +5,7 @@ When BTW came out, it had a decent amount of tech compared to other mods, but as
 - Piston Drill: new type of automation that lets you break blocks.
 - Crusher: new type of recipe that involves lifting a heavy object like maybe the anvil, and dropping it, potentially with a pulley system. Could potentially be used for optional efficiency recipes.
 - Limited liquids: automation that involves moving around limited liquids, like milk. A fluid tank multiblock can be used to store these liquids.
+- Overpowering: BTW has a system of overpowering, but it's currently not used much. Could be used for a new type of recipe.
 - Boiler: stoking the fluid tank could allow for boiling fluids, which could either be used in recipes, or maybe to power yet another machine, like using the boiler to power a piston drill, turning it into a drill press. Stoking the boiler could require a fire rework and stoked soul-fire.
 - Lathe and CNC: late-game automation that involves a turntable to make a lathe, whose recipes require some "programming", for example by putting complex patterns in a Block Dispenser.
 - More assembly recipes: assembly recipes are recipes that require using a number of machines, so that automating the recipe fully requires chaining together more machinery. To aid in this, we could add progressive items that store progress between two states, like mods like Create do, to avoid having to add a bunch of in-between items that don't do anything else.
